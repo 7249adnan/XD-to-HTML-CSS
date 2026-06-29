@@ -1,0 +1,17 @@
+{
+  "id": "com.adnan.module1",
+  "name": "Module1 Plugin",
+  "version": "1.0.0",
+  "manifestVersion": 5,
+  "host": {
+    "app": "XD",
+    "minVersion": "45.0"
+  },
+  "entryPoints": [
+    {
+      "type": "panel",
+      "id": "panel",
+      "label": "Module1 Panel"
+    }
+  ]
+}

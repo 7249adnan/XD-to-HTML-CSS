@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        button {
+            width: 100%;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <button id="exportBtn">Export HTML</button>
+
+    <script>
+        const { editDocument } = require("application");
+
+        document.getElementById("exportBtn").addEventListener("click", () => {
+            editDocument({ editLabel: "Export Code" }, (selection) => {
+                require("./main").commands.exportCode(selection);
+            });
+        });
+    </script>
+</body>
+</html>
